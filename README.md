@@ -106,15 +106,4 @@ the whole question.
 | `requirements.txt` | Dependencies |
 | `sample_data.csv` | Small demo dataset |
 
-## Notes / possible extensions
 
-- Swap `MODEL` in `llm_client.py` if you want a different Groq-hosted model
-  (see console.groq.com/docs/models for the current list).
-- To switch back to Anthropic's Claude models instead of Groq, change
-  `get_client()` to use the `anthropic` SDK again (`pip install anthropic`)
-  and read `ANTHROPIC_API_KEY` — the rest of the app (sandbox, prompts,
-  parsing) doesn't need to change since both APIs return plain JSON text.
-- The row/size caps in `app.py` (`MAX_ROWS`, `MAX_MB`) are conservative
-  defaults — adjust for your environment.
-- For multi-file analysis, register additional DuckDB tables and extend the
-  schema block sent to `plan_query`.
