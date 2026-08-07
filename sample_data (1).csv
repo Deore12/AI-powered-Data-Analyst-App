@@ -1,0 +1,26 @@
+order_id,customer,category,region,revenue,units,order_date
+1001,Alice Chen,Electronics,West,1200.50,2,2024-01-05
+1002,Bob Martinez,Home,East,89.99,1,2024-01-07
+1003,Carla Diaz,Electronics,West,450.00,1,2024-01-10
+1004,David Kim,Apparel,North,65.25,3,2024-01-12
+1005,Alice Chen,Electronics,West,999.00,1,2024-01-15
+1006,Evan Wright,Home,South,142.30,2,2024-01-18
+1007,Fiona Lee,Apparel,North,210.75,4,2024-01-20
+1008,Grace Park,Electronics,East,3200.00,1,2024-01-22
+1009,Bob Martinez,Home,East,56.40,1,2024-01-25
+1010,Henry Osei,Apparel,South,320.10,5,2024-01-28
+1011,Alice Chen,Electronics,West,780.00,2,2024-02-02
+1012,Carla Diaz,Home,West,120.00,1,2024-02-04
+1013,Ivy Novak,Electronics,North,540.25,1,2024-02-06
+1014,David Kim,Apparel,North,45.00,1,2024-02-09
+1015,Grace Park,Electronics,East,4100.00,1,2024-02-11
+1016,Jack Ito,Home,South,73.60,2,2024-02-14
+1017,Fiona Lee,Apparel,North,198.00,3,2024-02-16
+1018,Evan Wright,Home,South,155.20,2,2024-02-19
+1019,Henry Osei,Apparel,South,410.00,6,2024-02-21
+1020,Alice Chen,Electronics,West,1050.00,2,2024-02-24
+1021,Ivy Novak,Electronics,North,610.00,1,2024-02-27
+1022,Jack Ito,Home,South,68.50,1,2024-03-01
+1023,Carla Diaz,Electronics,West,470.00,1,2024-03-03
+1024,Grace Park,Electronics,East,9800.00,1,2024-03-05
+1025,David Kim,Apparel,North,52.75,2,2024-03-08
