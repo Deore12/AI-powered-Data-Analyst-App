@@ -101,7 +101,7 @@ the whole question.
 | File | Purpose |
 |---|---|
 | `app.py` | Streamlit UI, session state, chat flow |
-| `llm_client.py` | Anthropic API calls: planning + answer generation |
+| `llm_client.py` |  API calls: planning + answer generation |
 | `sandbox.py` | Validated, restricted execution of generated SQL/Python |
 | `requirements.txt` | Dependencies |
 | `sample_data.csv` | Small demo dataset |
